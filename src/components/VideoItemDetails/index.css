@@ -1,0 +1,63 @@
+/* Background colors */
+.video-details-container.light-theme {
+  background-color: #f9f9f9;
+}
+
+.video-details-container.dark-theme {
+  background-color: #0f0f0f;
+}
+
+/* Container layout for Menu and Video side by side */
+.main-body {
+  display: flex;
+  flex-direction: row;
+  min-height: 100vh; /* optional, ensures full screen height */
+}
+
+/* Menu width */
+.menu-component {
+  width: 250px; /* or any appropriate width */
+}
+
+/* Main video content */
+.video-content {
+  flex-grow: 1;
+  padding: 20px;
+}
+
+/* Buttons */
+.action-buttons {
+  display: flex;
+  gap: 10px;
+  margin: 10px 0;
+}
+
+.button-active {
+  color: #2563eb;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.button-inactive {
+  color: #64748b;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* Other styles */
+.channel-details {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.channel-logo {
+  width: 40px;
+  height: 40px;
+  border-radius: 20px;
+}

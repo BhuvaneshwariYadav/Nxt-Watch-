@@ -1,0 +1,133 @@
+/* index.css */
+
+.gaming-body {
+  padding: 20px;
+  flex-grow: 1;
+  overflow-y: auto;
+  min-height: 100vh;
+}
+
+.gaming-content {
+  display: flex;
+  flex-direction: column;
+}
+
+.gaming-header {
+  display: flex;
+  align-items: center;
+  background-color: #f1f5f9;
+  padding: 10px 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.dark-theme .gaming-header {
+  background-color: #212121;
+}
+
+
+.gaming-title {
+  font-size: 24px;
+  font-weight: bold;
+  color: #1e293b;
+}
+
+.dark-theme .gaming-title {
+  color: #ffffff;
+}
+
+.gaming-video-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 20px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.gaming-video-item {
+  background-color: transparent;
+  border-radius: 8px;
+  overflow: hidden;
+  transition: transform 0.2s ease-in-out;
+}
+
+.gaming-video-item:hover {
+  transform: scale(1.02);
+}
+
+.gaming-video-link {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+}
+
+.gaming-thumbnail {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.gaming-video-title {
+  font-size: 16px;
+  margin-top: 10px;
+  font-weight: 500;
+  color: #0f172a;
+}
+
+.dark-theme .gaming-video-title {
+  color: #f8fafc;
+}
+
+.gaming-video-views {
+  font-size: 14px;
+  color: #64748b;
+}
+
+.dark-theme .gaming-video-views {
+  color: #cbd5e1;
+}
+
+/* Message container (empty/fail) reuse) */
+.message-container {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.message-image {
+  max-width: 300px;
+  margin-bottom: 20px;
+}
+
+.message-heading {
+  font-size: 22px;
+  margin-bottom: 10px;
+  color: #1e293b;
+}
+
+.dark-theme .message-heading {
+  color: #ffffff;
+}
+
+.message-text {
+  color: #475569;
+  font-size: 16px;
+}
+
+.dark-theme .message-text {
+  color: #cbd5e1;
+}
+
+.retry-button {
+  margin-top: 20px;
+  padding: 10px 20px;
+  background-color: #3b82f6;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.retry-button:hover {
+  background-color: #2563eb;
+}

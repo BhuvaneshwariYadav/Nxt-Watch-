@@ -1,0 +1,97 @@
+/* Sidebar container */
+.sidebar-container {
+  width: 240px;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  left: 0;
+  top: 0;
+  padding: 20px;
+  box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1);
+}
+
+.sidebar-container.light {
+  background-color: #f9f9f9;
+}
+
+.sidebar-container.dark {
+  background-color: #181818;
+}
+
+/* Nav List */
+.nav-list {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* Nav Item */
+.nav-item {
+  margin-bottom: 10px;
+}
+
+.nav-item a {
+  display: flex;
+  align-items: center;
+  padding: 10px 15px;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 500;
+  border-radius: 8px;
+  transition: background-color 0.3s ease;
+}
+
+.nav-item.light a {
+  color: #000;
+}
+
+.nav-item.dark a {
+  color: #fff;
+}
+
+.nav-item.active a {
+  font-weight: 700;
+  background-color: #e2e8f0;
+}
+
+.nav-item.light.active a {
+  background-color: #e2e8f0;
+}
+
+.nav-item.dark.active a {
+  background-color: transparent; /* you can tweak if you want different */
+}
+
+/* Hover effect */
+.nav-item.light a:hover {
+  background-color: #e2e8f0;
+}
+
+.nav-item.dark a:hover {
+  background-color: #313131;
+}
+
+/* Icons inside links */
+.icon {
+  margin-right: 10px;
+  font-size: 20px;
+}
+
+/* Contact container */
+.contact-container {
+  padding-top: 20px;
+}
+
+.contact-container.light p {
+  color: #606060;
+}
+
+.contact-container.dark p {
+  color: #cccccc;
+}
+
+.social-icons img {
+  width: 24px;
+  margin-right: 10px;
+}

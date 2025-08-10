@@ -1,0 +1,219 @@
+/* Container for the whole page */
+.home-container {
+  display: flex;
+  flex-direction: column;
+  padding-top: 60px; /* Header height */
+  min-height: 100vh;
+  color: #000000;
+  background-color: #f9f9f9;
+}
+
+.home-container.dark {
+  background-color: #181818;
+  color: #ffffff;
+}
+
+/* Main content area with sidebar and content */
+.main-content {
+  display: flex;
+  flex-grow: 1;
+  height: calc(100vh - 60px); /* Header height */
+  overflow: hidden;
+}
+
+/* Content area for the video list and search */
+.content-area {
+  flex-grow: 1;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+/* Banner styles */
+.banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-image: url('https://assets.ccbp.in/frontend/react-js/nxt-watch-banner-bg.png');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  padding: 16px;
+  height: 200px;
+  color: black; /* fallback */
+}
+
+.banner-left {
+  display: flex;
+  flex-direction: column;
+}
+
+.banner-logo {
+  height: 30px;
+}
+
+.banner-text {
+  font-size: 16px;
+  margin: 10px 0;
+  color: inherit; /* inherit from theme */
+}
+
+.home-container.light .banner-text {
+  color: #000000;
+}
+
+.home-container.dark .banner-text {
+  color: #ffffff;
+}
+
+.banner-button {
+  background-color: transparent;
+  border: 1px solid;
+  padding: 8px 16px;
+  cursor: pointer;
+  color: inherit;
+  border-color: inherit;
+}
+
+/* Close button on banner */
+.close-button {
+  background: none;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+  color: inherit;
+}
+
+/* Search bar container */
+.search-bar-container {
+  display: flex;
+  padding: 16px 0;
+  gap: 8px;
+}
+
+/* Search input */
+.search-input {
+  flex-grow: 1;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  background-color: #ffffff;
+  color: #000000;
+}
+
+.home-container.dark .search-input {
+  background-color: #181818;
+  color: #ffffff;
+  border: 1px solid #444;
+}
+
+/* Search button */
+.search-button {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  background-color: #ebebeb;
+  color: #000000;
+}
+
+.home-container.dark .search-button {
+  background-color: #383838;
+  color: #ffffff;
+}
+
+/* Video list - flex wrap with gaps */
+.video-list {
+  list-style-type: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+/* Video item */
+.video-item {
+  width: 250px;
+}
+
+/* Video thumbnail */
+.thumbnail {
+  width: 100%;
+  border-radius: 8px;
+}
+
+/* Channel info container */
+.channel-info {
+  display: flex;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+/* Channel logo */
+.channel-logo {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+}
+
+/* Video details */
+.video-details {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Video title */
+.video-title {
+  font-weight: bold;
+  margin: 8px 0 4px;
+  color: inherit;
+}
+
+/* Channel name */
+.channel-name {
+  font-size: 14px;
+  color: #7e858e;
+}
+
+/* Views and time container */
+.views-and-time {
+  display: flex;
+  align-items: center;
+  font-size: 13px;
+  color: #7e858e;
+  gap: 4px;
+}
+
+/* Message container (for error, empty, etc.) */
+.message-container {
+  text-align: center;
+  margin-top: 40px;
+}
+
+/* Message images */
+.message-image {
+  width: 250px;
+  margin-bottom: 16px;
+}
+
+/* Message heading */
+.message-heading {
+  font-size: 20px;
+  color: inherit;
+}
+
+/* Message text */
+.message-text {
+  font-size: 16px;
+  color: #7e858e;
+}
+
+/* Retry button */
+.retry-button {
+  padding: 8px 16px;
+  background-color: #4f46e5;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-top: 10px;
+}

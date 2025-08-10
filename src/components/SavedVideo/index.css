@@ -1,0 +1,101 @@
+/* Base Styles */
+.saved-videos-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Layout for Header + Menu + Content */
+.saved-videos-content {
+  display: flex;
+  flex-grow: 1;
+}
+
+.saved-videos-container {
+  flex-grow: 1;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+/* No Saved Videos Styling */
+.no-videos-container {
+  text-align: center;
+  margin: 50px auto;
+}
+
+.no-videos-img {
+  width: 300px;
+  max-width: 90%;
+  margin-bottom: 20px;
+}
+
+/* Saved Videos List */
+.saved-videos-list {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+.saved-video-item {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 20px;
+  text-decoration: none;
+}
+
+.video-link {
+  display: flex;
+  text-decoration: none;
+  color: inherit;
+}
+
+.thumbnail {
+  width: 250px;
+  height: auto;
+  margin-right: 16px;
+  border-radius: 8px;
+}
+
+.video-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.video-title {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.video-channel,
+.video-views,
+.video-date {
+  font-size: 14px;
+  margin-bottom: 4px;
+  color: #606060;
+}
+
+/* Theme: Light */
+.light-theme {
+  background-color: #f9f9f9;
+  color: #000000;
+}
+
+.light-theme .video-channel,
+.light-theme .video-views,
+.light-theme .video-date {
+  color: #606060;
+}
+
+/* Theme: Dark */
+.dark-theme {
+  background-color: #0f0f0f;
+  color: #ffffff;
+}
+
+.dark-theme .video-channel,
+.dark-theme .video-views,
+.dark-theme .video-date {
+  color: #cccccc;
+}
